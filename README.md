@@ -18,13 +18,13 @@ NOVA AI is a complete, production-grade, multi-model conversational AI platform 
   - Token-by-token progressive streaming
   - Rich Markdown, LaTeX equations ($ and $$ with KaTeX), syntax-highlighted code blocks with copy buttons, formatted tables, lists, and quotes
   - Message editing, response regeneration, instant stream cancellation (Esc)
-  - Auto-generated conversation titles, search, pin/unpin, and JSON conversation exports
+  - Auto-generated conversation titles, search, pin/unpin, and JSON conversation   exports
 - **Dedicated Live Voice Mode:**
   - Fullscreen real-time voice modal with HTML5 Canvas reactive audio visualizer
   - Web Audio API `AnalyserNode` connected to microphone frequency data and speech output
   - Status indicators: `Connecting`, `Listening`, `Processing`, `Speaking`, `Interrupted`
   - Automatic turn detection and conversational pauses
-  - Instant speech interruption (cuts off assistant speech immediately when the user speaks)
+  - Instant speech interruption (cuts off assistant speech immediately when the   user speaks)
   - Real-time live transcript overlay
 
 ### 3. Unified Context Continuity (Chat & Voice Together)
