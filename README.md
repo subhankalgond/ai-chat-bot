@@ -1,4 +1,4 @@
-# NOVA AI — Multi-Model Conversational AI Platform
+# NOVA AI  —  Multi-Model Conversational AI Platform
 ### ChatGPT + Google Gemini + Anthropic Claude + Real-Time Voice
 
 NOVA AI is a complete, production-grade, multi-model conversational AI platform that unites the capabilities of OpenAI GPT, Google Gemini, and Anthropic Claude with an interruptible real-time voice experience, multimodal document intelligence, and web search citations.
